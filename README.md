@@ -4,7 +4,7 @@ CS student at the **University of Illinois Chicago**, graduating May 2027 (GPA 4
 
 I like building things from scratch that people actually use, and making sure they keep working. Most of my projects end up with a real database, real users, and a lot of tests.
 
-Right now I'm looking for software engineering or SDET internships and new-grad roles, in Chicago or remote.
+Right now I'm looking for software engineering roles, in Chicago or remote.
 
 ## Stuff I've built
 

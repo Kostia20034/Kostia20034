@@ -1,4 +1,4 @@
-# Hi, I'm Kostia
+# Hi, I'm Kostiantyn
 
 CS student at the **University of Illinois Chicago**, graduating May 2027 (GPA 4.00).
 

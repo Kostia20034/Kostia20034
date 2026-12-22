@@ -16,7 +16,7 @@ Applying to jobs means filling out the same forms over and over, so I built a to
 
 **[Solomiia's Gallery](https://www.solomiia-art.me)** · Java, Spring Boot, PostgreSQL, React, AWS S3
 
-An online gallery that my sister using to show and manage her paintings. It has a Spring Boot API with an admin login, image uploads to S3, and 78 tests that run in GitHub Actions. While building it, I found and fixed a bug that let any logged-in user read the contact messages. ([backend](https://github.com/Kostia20034/art-gallery-api), [frontend](https://github.com/Kostia20034/art-gallery-frontend))
+An online gallery that a working artist uses to show and manage her paintings. It has a Spring Boot API with an admin login, image uploads to S3, and 78 tests that run in GitHub Actions. While building it, I found and fixed a bug that let any logged-in user read the contact messages. ([backend](https://github.com/Kostia20034/art-gallery-api), [frontend](https://github.com/Kostia20034/art-gallery-frontend))
 
 **[Elevator Dispatch Simulator](https://kostia20034.github.io/elevator-dispatch-simulator/)** · C, POSIX Threads, JavaScript
 

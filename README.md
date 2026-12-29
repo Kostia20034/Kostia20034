@@ -16,15 +16,15 @@ Applying to jobs means filling out the same forms over and over, so I built a to
 
 **[Solomiia's Gallery](https://www.solomiia-art.me)** · Java, Spring Boot, PostgreSQL, React, AWS S3
 
-An online gallery that a working artist uses to show and manage her paintings. It has a Spring Boot API with an admin login, image uploads to S3, and 78 tests that run in GitHub Actions. While building it, I found and fixed a bug that let any logged-in user read the contact messages. ([backend](https://github.com/Kostia20034/art-gallery-api), [frontend](https://github.com/Kostia20034/art-gallery-frontend))
+An online gallery that a working artist uses to show and manage her paintings. It has a Spring Boot API with an admin login, image uploads to S3, and 78 tests that run in GitHub Actions. While building it, I found and fixed a bug that let any logged-in user read the contact messages. ([backend](https://github.com/Kostia20034/art-gallery-api), [frontend](https://github.com/Kostia20034/art-gallery-frontend), [API docs](https://art-gallery-api-production-683f.up.railway.app/swagger-ui/index.html))
 
 **[Elevator Dispatch Simulator](https://kostia20034.github.io/elevator-dispatch-simulator/)** · C, POSIX Threads, JavaScript
 
 This started as a Systems Programming assignment, and I kept going with it. Up to 90 passenger and elevator threads run at once without two passengers ever getting the same elevator. Sending the closest free elevator cut travel distance by up to 13%, and a browser replay shows step by step how the threads coordinate. ([code](https://github.com/Kostia20034/elevator-dispatch-simulator))
 
-**[AI Calorie Tracker](https://github.com/Kostia20034/Calorie-tracker)** · Python, FastAPI, React Native, Gemini API
+**[AI Calorie Tracker](https://calorie-tracker-production-0f3f599a.up.railway.app)** · Python, FastAPI, React Native, Gemini API
 
-Log a meal by typing it, describing it ("two eggs and toast"), or snapping a photo, and Gemini estimates the calories and macros.
+Log a meal by typing it, describing it ("two eggs and toast"), or snapping a photo, and Gemini estimates the calories and macros. ([code](https://github.com/Kostia20034/Calorie-tracker), [API docs](https://calorie-tracker-production-0f3f599a.up.railway.app/docs))
 
 ## Experience
 

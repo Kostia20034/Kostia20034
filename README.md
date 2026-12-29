@@ -10,9 +10,9 @@ I'm looking for **new-grad software engineering and SDET roles**, in Chicago or 
 
 ## Stuff I've built
 
-**[CS Basher](https://kostia20034.github.io)** · TypeScript, React, Node.js, PostgreSQL
+**[CS Basher](https://kostia20034.github.io)** · TypeScript, React, Node.js, SQLite
 
-Applying to jobs means filling out the same forms over and over, so I built a tool for it. It syncs 8,200+ job listings from 2,200+ companies every two hours, and a Chrome extension fills out applications on Greenhouse, Lever, Workday, Ashby and other company sites. You check each one and press Submit yourself. Five people use it, and 72 automated tests cover it. ([code](https://github.com/Kostia20034/Job-Search))
+Applying to jobs means filling out the same forms over and over, so I built a tool for it. It checks 4,600+ open job listings from 1,600+ companies every two hours, shows how well each job fits your resume, and a Chrome extension fills out applications on Greenhouse, Lever, Workday, Ashby and other company sites. You check each one and press Submit yourself. Five people used the first version. I then rebuilt it to be much smaller, and 83 automated tests cover it. ([code](https://github.com/Kostia20034/Job-Search))
 
 **[Solomiia's Gallery](https://www.solomiia-art.me)** · Java, Spring Boot, PostgreSQL, React, AWS S3
 

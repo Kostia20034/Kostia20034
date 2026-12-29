@@ -29,7 +29,7 @@ Log a meal by typing it, describing it ("two eggs and toast"), or snapping a pho
 ## Experience
 
 - **Handshake AI**, AI Training Contributor (Visual Reasoning), July 2026 to now: write and review questions and answers about charts and dense text for 300+ AI training tasks
-- **Freelance SDET**, October 2022 to April 2023: automated 500+ UI tests (Java, Selenium, Cucumber) and checked REST APIs with 250+ Postman tests
+- **Freelance/Contract SDET**, October 2022 to April 2023: automated 500+ UI tests (Java, Selenium, Cucumber) and checked REST APIs with 250+ Postman tests
 
 ## What I work with
 
